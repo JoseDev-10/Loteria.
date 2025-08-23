@@ -1,7 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="28e739a5-d38c-403c-bbb8-2abfa569edb7" name="Changes" comment="" />
+    <list default="true" id="28e739a5-d38c-403c-bbb8-2abfa569edb7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/Boleto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/CalculadoraPremios.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ConstantesJuego.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/GeneradorNumeros.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/IBoletoValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ICalculadoraPremios.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ISorteo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/LoteriaTinkaMenu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/Premio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ResultadoSorteo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/SorteoSimple.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ValidadorBoleto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Model/Loteria.java" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,29 +28,80 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Enum" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../Loteria" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JoseDev-10&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JoseDev-10/Loteria..git&quot;,
+    &quot;accountId&quot;: &quot;3bc96101-6efc-46e6-b1ab-f56c82acd9e6&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="31UIfyCmDpGEWJZOm0FvPnceozZ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.LoteriaTinkaMenu.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/INTELLIJ IDEA/MODULO I/Loteria",
     "onboarding.tips.debug.path": "D:/INTELLIJ IDEA/MODULO I/Loteria/src/Main.java"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="LoteriaTinkaMenu" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoteriaTinka.LoteriaTinkaMenu" />
+      <module name="Loteria." />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LoteriaTinka.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Loteria" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Loteria" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LoteriaTinkaMenu" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="28e739a5-d38c-403c-bbb8-2abfa569edb7" name="Changes" comment="" />
@@ -47,7 +116,7 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/../Loteria/src/Main.java</url>
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
           <line>11</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
