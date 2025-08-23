@@ -5,20 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="28e739a5-d38c-403c-bbb8-2abfa569edb7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/Boleto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/CalculadoraPremios.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ConstantesJuego.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/GeneradorNumeros.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/IBoletoValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ICalculadoraPremios.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ISorteo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/LoteriaTinkaMenu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/Premio.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ResultadoSorteo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/SorteoSimple.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LoteriaTinka/ValidadorBoleto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Model/Loteria.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/LoteriaTinka/LoteriaTinkaMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/LoteriaTinka/LoteriaTinkaMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +38,9 @@
     &quot;accountId&quot;: &quot;3bc96101-6efc-46e6-b1ab-f56c82acd9e6&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -111,16 +103,5 @@
       <updated>1755572332341</updated>
     </task>
     <servers />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/Main.java</url>
-          <line>11</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>

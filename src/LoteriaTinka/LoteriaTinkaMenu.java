@@ -14,10 +14,15 @@ public class LoteriaTinkaMenu {
     private static final AtomicInteger CONTADOR = new AtomicInteger(1);
 
     public static void main(String[] args) {
-     //Menú de la aplicación
+
+        //Inicializar
         mostrarBanner();
+        //Lista
         List<Boleto> boletos = new ArrayList<>();
+        //Variable
         boolean salir = false;
+
+        //Bucle While
         while(!salir){
             switch (menu()) {
                 case 1 -> boletos.add(crearBoletoManual());
@@ -40,31 +45,33 @@ public class LoteriaTinkaMenu {
             }
         }
     }
-
+    //Método
     private static void mostrarBanner(){
         System.out.println("""
-
-
     Lotería 6/45 (parecida a la Tinka)
-    Números por boleto: %d | Rango: %d-%d | Comodín: %s
-""".formatted(ConstantesJuego.NUMEROS_POR_BOLETO, ConstantesJuego.MIN, ConstantesJuego.MAX,
-                ConstantesJuego.USA_COMODIN ? "Sí" : "No"));
+        Números por boleto: %d | Rango: %d-%d | Comodín: %s
+    """.formatted(ConstantesJuego.NUMEROS_POR_BOLETO, ConstantesJuego.MIN, ConstantesJuego.MAX,
+                    ConstantesJuego.USA_COMODIN ? "Sí" : "No"));
     }
 
+    //Menu
     private static int menu(){
         System.out.println("""
----- MENÚ ----
-1) Crear boleto manual
-2) Crear boleto aleatorio (Quick Pick)
-3) Listar mis boletos
-4) Realizar sorteo
-5) Salir
-Seleccione: """);
+        ---- MENÚ ----
+        1) Crear boleto manual
+        2) Crear boleto aleatorio (Quick Pick)
+        3) Listar mis boletos
+        4) Realizar sorteo
+        5) Salir
+        Seleccione: """);
         System.out.print("> ");
         String s = SC.nextLine().trim();
-        try { return Integer.parseInt(s); } catch (Exception e) { return -1; }
+        try { return Integer.parseInt(s);
+        } catch (Exception e) {
+            return -1; }
     }
 
+    //Boleto manual
     private static Boleto crearBoletoManual(){
         System.out.printf("Ingresa %d números únicos entre %d y %d separados por espacios:%n> ",
                 ConstantesJuego.NUMEROS_POR_BOLETO, ConstantesJuego.MIN, ConstantesJuego.MAX);
@@ -90,6 +97,7 @@ Seleccione: """);
         }
     }
 
+    //Boleto aleatorio
     private static Boleto crearBoletoAleatorio(){
         Set<Integer> nums = GENERADOR.generarUnicos(ConstantesJuego.NUMEROS_POR_BOLETO,
                 ConstantesJuego.MIN, ConstantesJuego.MAX);
@@ -98,11 +106,13 @@ Seleccione: """);
         return b;
     }
 
+    //Listar boletos
     private static void listarBoletos(List<Boleto> boletos){
         System.out.println("\nTus boletos:");
         for (Boleto b : boletos) System.out.println(" - " + b);
     }
 
+    //Imprimir premios
     private static void imprimirPremios(Map<Boleto, Premio> premios){
         System.out.println("\n=== PREMIOS ===");
         Map<Premio, Integer> conteo = new EnumMap<>(Premio.class);
@@ -116,7 +126,7 @@ Seleccione: """);
             if (c > 0) System.out.printf(" - %s: %d%n", p.getDescripcion(), c);
         }
     }
-
+    //Generar Id
     private static String generarId(){
         return "B-" + String.format("%04d", CONTADOR.getAndIncrement());
     }
